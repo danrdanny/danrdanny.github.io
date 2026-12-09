@@ -19,6 +19,36 @@ section {
 	scroll-margin-top: 80px;
 }
 
+.section-title {
+  color: #405E8A;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.75rem;
+}
+
+.section-title-bar {
+  width: 48px;
+  height: 3px;
+  background-color: #B73822;
+  border-radius: 2px;
+}
+
+/* Subsection labels (e.g., Applications, Methods & Data Types) */
+.subsection-label {
+  color: #405E8A;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.subsection-rule {
+  border-top: 1px solid #659AD2;
+  opacity: 0.5;
+}
+
 h2 {
   color: #659AD2;
   text-align: center;
@@ -37,6 +67,11 @@ h2 {
   margin: 0 auto 0 auto;
   width: 88vw;
   height: fit-content;
+}
+
+#carousel {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 48px, #000 calc(100% - 96px), transparent 100%);
+          mask-image: linear-gradient(to right, transparent 0, #000 48px, #000 calc(100% - 96px), transparent 100%);
 }
 
 #carousel::-webkit-scrollbar {
